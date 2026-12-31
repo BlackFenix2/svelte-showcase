@@ -1,4 +1,5 @@
 <script lang="ts">
+  import '@fortawesome/fontawesome-free/css/all.css';
   import { Container, Row, Col } from 'sveltestrap';
 </script>
 

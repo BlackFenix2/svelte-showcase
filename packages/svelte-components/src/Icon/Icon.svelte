@@ -1,4 +1,6 @@
 <script lang="ts">
+  import '@fortawesome/fontawesome-free/css/all.css';
+
   let className: string;
 
   export { className as class };
@@ -11,12 +13,6 @@
   }
 </style>
 
-<svelte:head>
-  <link
-    rel="stylesheet"
-    href="https://use.fontawesome.com/releases/v5.14.0/css/all.css" />
-
-</svelte:head>
 <template>
 
   <i class={className} />

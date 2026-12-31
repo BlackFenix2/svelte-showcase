@@ -16,6 +16,7 @@
     "format": "prettier --ignore-path .gitignore --write --plugin-search-dir=. ."
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^5.15.4",
     "sveltestrap": "^5.6.3"
   },
   "devDependencies": {
