@@ -6154,7 +6154,7 @@ var init_slug_json_a4744992 = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/Offcanvas.svelte_svelte_type_style_lang-66fff3de.js
+// .svelte-kit/output/server/chunks/Offcanvas.svelte_svelte_type_style_lang-5f60290c.js
 function toClassName(value) {
   let result = "";
   if (typeof value === "string" || typeof value === "number") {
@@ -6177,10 +6177,10 @@ function classnames(...args) {
   return args.map(toClassName).filter(Boolean).join(" ");
 }
 var Container;
-var init_Offcanvas_svelte_svelte_type_style_lang_66fff3de = __esm({
-  ".svelte-kit/output/server/chunks/Offcanvas.svelte_svelte_type_style_lang-66fff3de.js"() {
+var init_Offcanvas_svelte_svelte_type_style_lang_5f60290c = __esm({
+  ".svelte-kit/output/server/chunks/Offcanvas.svelte_svelte_type_style_lang-5f60290c.js"() {
     init_shims();
-    init_app_2331a15a();
+    init_app_4bfb3218();
     Container = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       let classes;
       let $$restProps = compute_rest_props($$props, ["class", "sm", "md", "lg", "xl", "xxl", "fluid"]);
@@ -6219,7 +6219,7 @@ var init_Offcanvas_svelte_svelte_type_style_lang_66fff3de = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/Button-bfc16bff.js
+// .svelte-kit/output/server/chunks/Button-a26d2fff.js
 function writable2(value, start2 = noop2) {
   let stop;
   const subscribers = new Set();
@@ -6262,11 +6262,11 @@ function writable2(value, start2 = noop2) {
   return { set, update, subscribe: subscribe2 };
 }
 var subscriber_queue2, Button;
-var init_Button_bfc16bff = __esm({
-  ".svelte-kit/output/server/chunks/Button-bfc16bff.js"() {
+var init_Button_a26d2fff = __esm({
+  ".svelte-kit/output/server/chunks/Button-a26d2fff.js"() {
     init_shims();
-    init_app_2331a15a();
-    init_Offcanvas_svelte_svelte_type_style_lang_66fff3de();
+    init_app_4bfb3218();
+    init_Offcanvas_svelte_svelte_type_style_lang_5f60290c();
     subscriber_queue2 = [];
     Button = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       let ariaLabel;
@@ -6354,9 +6354,9 @@ var init_Button_bfc16bff = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/__layout-467c3bfa.js
-var layout_467c3bfa_exports = {};
-__export(layout_467c3bfa_exports, {
+// .svelte-kit/output/server/chunks/__layout-4008af10.js
+var layout_4008af10_exports = {};
+__export(layout_4008af10_exports, {
   default: () => _layout
 });
 function getWindow(node) {
@@ -7566,12 +7566,12 @@ function getExpandClass(expand) {
   return `navbar-expand-${expand}`;
 }
 var Collapse, max, min, round, top, bottom, right, left, auto, basePlacements, start, end, clippingParents, viewport, popper, reference, variationPlacements, placements, beforeRead, read, afterRead, beforeMain, main, afterMain, beforeWrite, write, afterWrite, modifierPhases, DEFAULT_OPTIONS, passive, eventListeners, popperOffsets$1, unsetSides, computeStyles$1, applyStyles$1, offset$1, hash$1, hash2, flip$1, preventOverflow$1, toPaddingObject, arrow$1, hide$1, defaultModifiers, createPopper, createContext, Dropdown, DropdownItem, DropdownMenu, DropdownToggle, Nav, Navbar, NavItem, NavLink, NavbarBrand, NavbarToggler, Nav_1, Header, css$2, Body2, css$1, Footer, css, _layout;
-var init_layout_467c3bfa = __esm({
-  ".svelte-kit/output/server/chunks/__layout-467c3bfa.js"() {
+var init_layout_4008af10 = __esm({
+  ".svelte-kit/output/server/chunks/__layout-4008af10.js"() {
     init_shims();
-    init_app_2331a15a();
-    init_Offcanvas_svelte_svelte_type_style_lang_66fff3de();
-    init_Button_bfc16bff();
+    init_app_4bfb3218();
+    init_Offcanvas_svelte_svelte_type_style_lang_5f60290c();
+    init_Button_a26d2fff();
     init_ssr();
     Collapse = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       let classes;
@@ -8312,7 +8312,7 @@ ${isOpen ? `<div${spread([
       })}</footer>`;
     });
     css = {
-      code: "html, body{width:100%;height:100%}#sapper{display:flex;min-height:100%;flex-direction:column}",
+      code: "html, body{width:100%;height:100%}#svelte{display:flex;min-height:100%;flex-direction:column}",
       map: null
     };
     _layout = create_ssr_component(($$result, $$props, $$bindings, slots) => {
@@ -8326,9 +8326,9 @@ ${isOpen ? `<div${spread([
   }
 });
 
-// .svelte-kit/output/server/chunks/__error-65dabedf.js
-var error_65dabedf_exports = {};
-__export(error_65dabedf_exports, {
+// .svelte-kit/output/server/chunks/__error-cdf75f6f.js
+var error_cdf75f6f_exports = {};
+__export(error_cdf75f6f_exports, {
   default: () => _error,
   load: () => load
 });
@@ -8336,10 +8336,10 @@ function load({ error: error2, status }) {
   return { props: { status, error: error2 } };
 }
 var css2, _error;
-var init_error_65dabedf = __esm({
-  ".svelte-kit/output/server/chunks/__error-65dabedf.js"() {
+var init_error_cdf75f6f = __esm({
+  ".svelte-kit/output/server/chunks/__error-cdf75f6f.js"() {
     init_shims();
-    init_app_2331a15a();
+    init_app_4bfb3218();
     init_ssr();
     css2 = {
       code: "h1.svelte-13zw5cb,p.svelte-13zw5cb{margin:0 auto}h1.svelte-13zw5cb{margin:0 0 0.5em 0;font-size:2.8em;font-weight:700}p.svelte-13zw5cb{margin:1em auto}@media(min-width: 480px){h1.svelte-13zw5cb{font-size:4em}}",
@@ -8364,12 +8364,12 @@ ${``}`;
   }
 });
 
-// .svelte-kit/output/server/chunks/_seo-b3f718b5.js
+// .svelte-kit/output/server/chunks/_seo-2500186e.js
 var Seo;
-var init_seo_b3f718b5 = __esm({
-  ".svelte-kit/output/server/chunks/_seo-b3f718b5.js"() {
+var init_seo_2500186e = __esm({
+  ".svelte-kit/output/server/chunks/_seo-2500186e.js"() {
     init_shims();
-    init_app_2331a15a();
+    init_app_4bfb3218();
     Seo = create_ssr_component(($$result, $$props, $$bindings, slots) => {
       let { title = "Svelte Showcase" } = $$props;
       let { description = "Ernie's web app trying out Svelte" } = $$props;
@@ -8385,18 +8385,18 @@ var init_seo_b3f718b5 = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/index-ce0db9f0.js
-var index_ce0db9f0_exports = {};
-__export(index_ce0db9f0_exports, {
+// .svelte-kit/output/server/chunks/index-4c6cee14.js
+var index_4c6cee14_exports = {};
+__export(index_4c6cee14_exports, {
   default: () => Routes
 });
 var css3, Routes;
-var init_index_ce0db9f0 = __esm({
-  ".svelte-kit/output/server/chunks/index-ce0db9f0.js"() {
+var init_index_4c6cee14 = __esm({
+  ".svelte-kit/output/server/chunks/index-4c6cee14.js"() {
     init_shims();
-    init_app_2331a15a();
-    init_Offcanvas_svelte_svelte_type_style_lang_66fff3de();
-    init_seo_b3f718b5();
+    init_app_4bfb3218();
+    init_Offcanvas_svelte_svelte_type_style_lang_5f60290c();
+    init_seo_2500186e();
     init_ssr();
     css3 = {
       code: "h1.svelte-1p84toy{margin:0 0 0.5em 0;font-size:2.8em;font-weight:700;text-transform:uppercase}figure.svelte-1p84toy{margin:0 0 1em 0}img.svelte-1p84toy{width:100%;max-width:400px;margin:0 0 1em 0}@media(min-width: 480px){h1.svelte-1p84toy{font-size:4em}}",
@@ -8423,9 +8423,9 @@ var init_index_ce0db9f0 = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/about-9df06ca6.js
-var about_9df06ca6_exports = {};
-__export(about_9df06ca6_exports, {
+// .svelte-kit/output/server/chunks/about-f7e94a57.js
+var about_f7e94a57_exports = {};
+__export(about_f7e94a57_exports, {
   default: () => About
 });
 function createCount() {
@@ -8438,13 +8438,13 @@ function createCount() {
   };
 }
 var count, About;
-var init_about_9df06ca6 = __esm({
-  ".svelte-kit/output/server/chunks/about-9df06ca6.js"() {
+var init_about_f7e94a57 = __esm({
+  ".svelte-kit/output/server/chunks/about-f7e94a57.js"() {
     init_shims();
-    init_app_2331a15a();
-    init_Button_bfc16bff();
-    init_Offcanvas_svelte_svelte_type_style_lang_66fff3de();
-    init_seo_b3f718b5();
+    init_app_4bfb3218();
+    init_Button_a26d2fff();
+    init_Offcanvas_svelte_svelte_type_style_lang_5f60290c();
+    init_seo_2500186e();
     init_ssr();
     count = createCount();
     About = create_ssr_component(($$result, $$props, $$bindings, slots) => {
@@ -8468,9 +8468,9 @@ ${validate_component(Container, "Container").$$render($$result, { fluid: true },
   }
 });
 
-// .svelte-kit/output/server/chunks/cameoparison-2756bc61.js
-var cameoparison_2756bc61_exports = {};
-__export(cameoparison_2756bc61_exports, {
+// .svelte-kit/output/server/chunks/cameoparison-a80e6767.js
+var cameoparison_a80e6767_exports = {};
+__export(cameoparison_a80e6767_exports, {
   default: () => Cameoparison
 });
 function cubicInOut(t) {
@@ -8564,13 +8564,13 @@ function createCameoparison() {
   };
 }
 var css$22, Welcome, css$12, CelebCard, initialState, cameoparisonStore, css4, Game, CaughtCheating, Cameoparison;
-var init_cameoparison_2756bc61 = __esm({
-  ".svelte-kit/output/server/chunks/cameoparison-2756bc61.js"() {
+var init_cameoparison_a80e6767 = __esm({
+  ".svelte-kit/output/server/chunks/cameoparison-a80e6767.js"() {
     init_shims();
-    init_app_2331a15a();
-    init_Button_bfc16bff();
-    init_Offcanvas_svelte_svelte_type_style_lang_66fff3de();
-    init_seo_b3f718b5();
+    init_app_4bfb3218();
+    init_Button_a26d2fff();
+    init_Offcanvas_svelte_svelte_type_style_lang_5f60290c();
+    init_seo_2500186e();
     init_ssr();
     css$22 = {
       code: "a.svelte-zca9nl{color:#7fdbff}h1.svelte-zca9nl{margin:0 0 0.5em 0;color:#ff3e00;font-size:min(12vw, 4em);font-weight:100;text-transform:uppercase}p.svelte-zca9nl{max-width:24em;margin:0 auto 1em auto;text-align:center}.logo.svelte-zca9nl{top:0.05em;left:0.02em;display:inline-block;width:0.8em;margin:-20px;background:url(/icons/compare.svg) 50% 50% no-repeat;background-size:100% 100%;text-indent:-9999px;transform:scale(1.4)}.categories.svelte-zca9nl{width:100%;max-width:26em;text-align:center}@media(max-width: 640px){.categories.svelte-zca9nl{display:flex;flex-direction:column;justify-content:center}}",
@@ -8746,9 +8746,9 @@ var init_cameoparison_2756bc61 = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/index-5f48b4ea.js
-var index_5f48b4ea_exports = {};
-__export(index_5f48b4ea_exports, {
+// .svelte-kit/output/server/chunks/index-44744424.js
+var index_44744424_exports = {};
+__export(index_44744424_exports, {
   default: () => Blog,
   load: () => load2
 });
@@ -8758,10 +8758,10 @@ async function load2({ page, fetch: fetch2, session, stuff }) {
   return { props: { posts: posts2 } };
 }
 var css5, Blog;
-var init_index_5f48b4ea = __esm({
-  ".svelte-kit/output/server/chunks/index-5f48b4ea.js"() {
+var init_index_44744424 = __esm({
+  ".svelte-kit/output/server/chunks/index-44744424.js"() {
     init_shims();
-    init_app_2331a15a();
+    init_app_4bfb3218();
     init_ssr();
     css5 = {
       code: "ul.svelte-1uzksw3{margin:0 0 1em 0;line-height:1.5}",
@@ -8782,9 +8782,9 @@ var init_index_5f48b4ea = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/_slug_-20541a9d.js
-var slug_20541a9d_exports = {};
-__export(slug_20541a9d_exports, {
+// .svelte-kit/output/server/chunks/_slug_-fb92bf63.js
+var slug_fb92bf63_exports = {};
+__export(slug_fb92bf63_exports, {
   default: () => U5Bslugu5D,
   load: () => load3
 });
@@ -8803,10 +8803,10 @@ async function load3({ page, fetch: fetch2, session, stuff }) {
   };
 }
 var css6, U5Bslugu5D;
-var init_slug_20541a9d = __esm({
-  ".svelte-kit/output/server/chunks/_slug_-20541a9d.js"() {
+var init_slug_fb92bf63 = __esm({
+  ".svelte-kit/output/server/chunks/_slug_-fb92bf63.js"() {
     init_shims();
-    init_app_2331a15a();
+    init_app_4bfb3218();
     init_ssr();
     css6 = {
       code: ".content.svelte-1cguj28 h2{font-size:1.4em;font-weight:500}.content.svelte-1cguj28 pre{padding:0.5em;background-color:#f9f9f9;border-radius:2px;box-shadow:inset 1px 1px 5px rgba(0, 0, 0, 0.05);overflow-x:auto}.content.svelte-1cguj28 ul{line-height:1.5}.content.svelte-1cguj28 li{margin:0 0 0.5em 0}.content.svelte-1cguj28 pre code{padding:0;background-color:transparent}",
@@ -8826,7 +8826,7 @@ var init_slug_20541a9d = __esm({
   }
 });
 
-// .svelte-kit/output/server/chunks/app-2331a15a.js
+// .svelte-kit/output/server/chunks/app-4bfb3218.js
 function noop2() {
 }
 function assign(tar, src2) {
@@ -9009,9 +9009,9 @@ function init(settings = default_settings) {
     amp: false,
     dev: false,
     entry: {
-      file: assets + "/_app/start-d2e171d8.js",
+      file: assets + "/_app/start-1f3571de.js",
       css: [assets + "/_app/assets/start-61d1577b.css", assets + "/_app/assets/vendor-28d9e71a.css"],
-      js: [assets + "/_app/start-d2e171d8.js", assets + "/_app/chunks/vendor-19e0ed71.js"]
+      js: [assets + "/_app/start-1f3571de.js", assets + "/_app/chunks/vendor-7ac27df2.js"]
     },
     fetched: void 0,
     floc: false,
@@ -9055,8 +9055,8 @@ function render(request, {
   return respond(__spreadProps(__spreadValues({}, request), { host }), options, { prerender });
 }
 var current_component, boolean_attributes, invalid_attribute_name_character, escaped2, missing_component, on_destroy, css7, Root, base, assets, user_hooks, template, options, default_settings, d, empty, manifest, get_hooks, module_lookup, metadata_lookup;
-var init_app_2331a15a = __esm({
-  ".svelte-kit/output/server/chunks/app-2331a15a.js"() {
+var init_app_4bfb3218 = __esm({
+  ".svelte-kit/output/server/chunks/app-4bfb3218.js"() {
     init_shims();
     init_ssr();
     Promise.resolve();
@@ -9143,13 +9143,13 @@ ${``}`;
       __proto__: null,
       [Symbol.toStringTag]: "Module"
     });
-    template = ({ head, body }) => '<!DOCTYPE html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8" />\n    <meta name="description" content="Svelte demo app" />\n    <meta name="viewport" content="width=device-width, initial-scale=1" />\n    <link rel="icon" href="/favicon.png" />\n    <link\n      rel="stylesheet"\n      href="https://use.fontawesome.com/releases/v5.14.0/css/all.css"\n    />\n    <link\n      rel="stylesheet"\n      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css"\n    />\n    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />\n    ' + head + '\n  </head>\n  <body>\n    <div id="svelte">' + body + "</div>\n  </body>\n</html>\n";
+    template = ({ head, body }) => '<!DOCTYPE html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8" />\n    <meta name="description" content="Svelte demo app" />\n    <meta name="viewport" content="width=device-width, initial-scale=1" />\n    <link rel="icon" href="/favicon.png" />\n    <link\n      rel="stylesheet"\n      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css"\n    />\n    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />\n    ' + head + '\n  </head>\n  <body>\n    <div id="svelte">' + body + "</div>\n  </body>\n</html>\n";
     options = null;
     default_settings = { paths: { "base": "", "assets": "" } };
     d = (s2) => s2.replace(/%23/g, "#").replace(/%3[Bb]/g, ";").replace(/%2[Cc]/g, ",").replace(/%2[Ff]/g, "/").replace(/%3[Ff]/g, "?").replace(/%3[Aa]/g, ":").replace(/%40/g, "@").replace(/%26/g, "&").replace(/%3[Dd]/g, "=").replace(/%2[Bb]/g, "+").replace(/%24/g, "$");
     empty = () => ({});
     manifest = {
-      assets: [{ "file": "favicon.png", "size": 3127, "type": "image/png" }, { "file": "icons/compare-512.png", "size": 9046, "type": "image/png" }, { "file": "icons/compare.svg", "size": 383, "type": "image/svg+xml" }, { "file": "icons/right.svg", "size": 511, "type": "image/svg+xml" }, { "file": "icons/wrong.svg", "size": 615, "type": "image/svg+xml" }, { "file": "images/Capture.PNG", "size": 41620, "type": "image/png" }, { "file": "images/caught-cheating-1.jpg", "size": 54662, "type": "image/jpeg" }, { "file": "logo-192.png", "size": 4760, "type": "image/png" }, { "file": "logo-512.png", "size": 13928, "type": "image/png" }, { "file": "manifest.json", "size": 358, "type": "application/json" }, { "file": "robots.txt", "size": 25, "type": "text/plain" }, { "file": "successkid.jpg", "size": 78652, "type": "image/jpeg" }],
+      assets: [{ "file": "favicon.png", "size": 3127, "type": "image/png" }, { "file": "icons/compare-512.png", "size": 9046, "type": "image/png" }, { "file": "icons/compare.svg", "size": 383, "type": "image/svg+xml" }, { "file": "icons/right.svg", "size": 511, "type": "image/svg+xml" }, { "file": "icons/wrong.svg", "size": 615, "type": "image/svg+xml" }, { "file": "images/Capture.PNG", "size": 41620, "type": "image/png" }, { "file": "images/caught-cheating-1.jpg", "size": 54662, "type": "image/jpeg" }, { "file": "logo-192.png", "size": 4760, "type": "image/png" }, { "file": "logo-512.png", "size": 13928, "type": "image/png" }, { "file": "manifest.json", "size": 370, "type": "application/json" }, { "file": "robots.txt", "size": 25, "type": "text/plain" }, { "file": "successkid.jpg", "size": 78652, "type": "image/jpeg" }],
       layout: "src/routes/__layout.svelte",
       error: "src/routes/__error.svelte",
       routes: [
@@ -9209,15 +9209,15 @@ ${``}`;
       externalFetch: hooks.externalFetch || fetch
     });
     module_lookup = {
-      "src/routes/__layout.svelte": () => Promise.resolve().then(() => (init_layout_467c3bfa(), layout_467c3bfa_exports)),
-      "src/routes/__error.svelte": () => Promise.resolve().then(() => (init_error_65dabedf(), error_65dabedf_exports)),
-      "src/routes/index.svelte": () => Promise.resolve().then(() => (init_index_ce0db9f0(), index_ce0db9f0_exports)),
-      "src/routes/about.svelte": () => Promise.resolve().then(() => (init_about_9df06ca6(), about_9df06ca6_exports)),
-      "src/routes/games/cameoparison.svelte": () => Promise.resolve().then(() => (init_cameoparison_2756bc61(), cameoparison_2756bc61_exports)),
-      "src/routes/blog/index.svelte": () => Promise.resolve().then(() => (init_index_5f48b4ea(), index_5f48b4ea_exports)),
-      "src/routes/blog/[slug].svelte": () => Promise.resolve().then(() => (init_slug_20541a9d(), slug_20541a9d_exports))
+      "src/routes/__layout.svelte": () => Promise.resolve().then(() => (init_layout_4008af10(), layout_4008af10_exports)),
+      "src/routes/__error.svelte": () => Promise.resolve().then(() => (init_error_cdf75f6f(), error_cdf75f6f_exports)),
+      "src/routes/index.svelte": () => Promise.resolve().then(() => (init_index_4c6cee14(), index_4c6cee14_exports)),
+      "src/routes/about.svelte": () => Promise.resolve().then(() => (init_about_f7e94a57(), about_f7e94a57_exports)),
+      "src/routes/games/cameoparison.svelte": () => Promise.resolve().then(() => (init_cameoparison_a80e6767(), cameoparison_a80e6767_exports)),
+      "src/routes/blog/index.svelte": () => Promise.resolve().then(() => (init_index_44744424(), index_44744424_exports)),
+      "src/routes/blog/[slug].svelte": () => Promise.resolve().then(() => (init_slug_fb92bf63(), slug_fb92bf63_exports))
     };
-    metadata_lookup = { "src/routes/__layout.svelte": { "entry": "pages/__layout.svelte-c180d48a.js", "css": ["assets/pages/__layout.svelte-a2967bdd.css", "assets/vendor-28d9e71a.css"], "js": ["pages/__layout.svelte-c180d48a.js", "chunks/vendor-19e0ed71.js"], "styles": [] }, "src/routes/__error.svelte": { "entry": "pages/__error.svelte-69d4bb67.js", "css": ["assets/pages/__error.svelte-153914c4.css", "assets/vendor-28d9e71a.css"], "js": ["pages/__error.svelte-69d4bb67.js", "chunks/vendor-19e0ed71.js"], "styles": [] }, "src/routes/index.svelte": { "entry": "pages/index.svelte-dcf08012.js", "css": ["assets/pages/index.svelte-0a2ed4e2.css", "assets/vendor-28d9e71a.css"], "js": ["pages/index.svelte-dcf08012.js", "chunks/vendor-19e0ed71.js", "chunks/_seo-055d7e0d.js"], "styles": [] }, "src/routes/about.svelte": { "entry": "pages/about.svelte-afc35ba3.js", "css": ["assets/vendor-28d9e71a.css"], "js": ["pages/about.svelte-afc35ba3.js", "chunks/vendor-19e0ed71.js", "chunks/_seo-055d7e0d.js"], "styles": [] }, "src/routes/games/cameoparison.svelte": { "entry": "pages/games/cameoparison.svelte-fc8cea85.js", "css": ["assets/pages/games/cameoparison.svelte-feee20b8.css", "assets/vendor-28d9e71a.css"], "js": ["pages/games/cameoparison.svelte-fc8cea85.js", "chunks/vendor-19e0ed71.js", "chunks/_seo-055d7e0d.js"], "styles": [] }, "src/routes/blog/index.svelte": { "entry": "pages/blog/index.svelte-9a1294d6.js", "css": ["assets/pages/blog/index.svelte-82dffb40.css", "assets/vendor-28d9e71a.css"], "js": ["pages/blog/index.svelte-9a1294d6.js", "chunks/vendor-19e0ed71.js"], "styles": [] }, "src/routes/blog/[slug].svelte": { "entry": "pages/blog/_slug_.svelte-f62a1380.js", "css": ["assets/pages/blog/_slug_.svelte-31243da9.css", "assets/vendor-28d9e71a.css"], "js": ["pages/blog/_slug_.svelte-f62a1380.js", "chunks/vendor-19e0ed71.js"], "styles": [] } };
+    metadata_lookup = { "src/routes/__layout.svelte": { "entry": "pages/__layout.svelte-966fd488.js", "css": ["assets/pages/__layout.svelte-837210a1.css", "assets/vendor-28d9e71a.css"], "js": ["pages/__layout.svelte-966fd488.js", "chunks/vendor-7ac27df2.js"], "styles": [] }, "src/routes/__error.svelte": { "entry": "pages/__error.svelte-bcd0a67a.js", "css": ["assets/pages/__error.svelte-153914c4.css", "assets/vendor-28d9e71a.css"], "js": ["pages/__error.svelte-bcd0a67a.js", "chunks/vendor-7ac27df2.js"], "styles": [] }, "src/routes/index.svelte": { "entry": "pages/index.svelte-f47a7ad7.js", "css": ["assets/pages/index.svelte-0a2ed4e2.css", "assets/vendor-28d9e71a.css"], "js": ["pages/index.svelte-f47a7ad7.js", "chunks/vendor-7ac27df2.js", "chunks/_seo-27a9c96c.js"], "styles": [] }, "src/routes/about.svelte": { "entry": "pages/about.svelte-6a79f2ab.js", "css": ["assets/vendor-28d9e71a.css"], "js": ["pages/about.svelte-6a79f2ab.js", "chunks/vendor-7ac27df2.js", "chunks/_seo-27a9c96c.js"], "styles": [] }, "src/routes/games/cameoparison.svelte": { "entry": "pages/games/cameoparison.svelte-541f9e10.js", "css": ["assets/pages/games/cameoparison.svelte-feee20b8.css", "assets/vendor-28d9e71a.css"], "js": ["pages/games/cameoparison.svelte-541f9e10.js", "chunks/vendor-7ac27df2.js", "chunks/_seo-27a9c96c.js"], "styles": [] }, "src/routes/blog/index.svelte": { "entry": "pages/blog/index.svelte-13974ee6.js", "css": ["assets/pages/blog/index.svelte-82dffb40.css", "assets/vendor-28d9e71a.css"], "js": ["pages/blog/index.svelte-13974ee6.js", "chunks/vendor-7ac27df2.js"], "styles": [] }, "src/routes/blog/[slug].svelte": { "entry": "pages/blog/_slug_.svelte-afa711c9.js", "css": ["assets/pages/blog/_slug_.svelte-31243da9.css", "assets/vendor-28d9e71a.css"], "js": ["pages/blog/_slug_.svelte-afa711c9.js", "chunks/vendor-7ac27df2.js"], "styles": [] } };
   }
 });
 
@@ -9230,7 +9230,7 @@ init_shims();
 // .svelte-kit/output/server/app.js
 init_shims();
 init_ssr();
-init_app_2331a15a();
+init_app_4bfb3218();
 
 // .svelte-kit/netlify/entry.js
 init();
